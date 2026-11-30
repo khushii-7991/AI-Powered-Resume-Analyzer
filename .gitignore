@@ -1,0 +1,33 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Credentials
+credentials.json
+serviceAccountKey.json
+secrets.json
+
+# Uploaded resumes
+uploads/
+
+# Operating system files
+.DS_Store
+Thumbs.db

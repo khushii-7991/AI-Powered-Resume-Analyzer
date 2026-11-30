@@ -1,0 +1,233 @@
+.analyze-container {
+  min-height: 90vh;
+  background-color: #020617;
+  color: white;
+  padding: 40px 20px;
+}
+
+.analyze-container > h1 {
+  text-align: center;
+  font-size: 32px;
+}
+
+.analyze-container > p {
+  text-align: center;
+  color: #94a3b8;
+  margin-top: 12px;
+}
+
+.analyze-form {
+  max-width: 750px;
+  margin: 35px auto;
+  background-color: #0f172a;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #334155;
+
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.analyze-form label {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.analyze-form input[type="file"] {
+  width: 100%;
+  padding: 25px;
+  border: 2px dashed #6366f1;
+  border-radius: 8px;
+  background-color: #1e293b;
+  color: white;
+}
+
+.analyze-form input::file-selector-button {
+  background-color: #4f46e5;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+.analyze-form textarea {
+  width: 100%;
+  background-color: #1e293b;
+  color: white;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  padding: 15px;
+  font-family: inherit;
+  font-size: 15px;
+  resize: vertical;
+}
+
+.analyze-form textarea:focus {
+  outline: 2px solid #6366f1;
+}
+
+.character-count {
+  text-align: right;
+  color: #94a3b8;
+  font-size: 13px;
+}
+.selected-file {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  background-color: #1e293b;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.selected-file div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.selected-file span {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.remove-file {
+  background-color: #dc2626;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.analyze-container .analyze-error {
+  max-width: 750px;
+  margin: 15px auto;
+  padding: 12px;
+  background-color: rgba(239, 68, 68, 0.1);
+  color: #f87171;
+  border-radius: 6px;
+}
+
+.analyze-form button[type="submit"] {
+  background-color: #4f46e5;
+  color: white;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.analyze-form button[type="submit"]:hover {
+  background-color: #4338ca;
+}
+
+@media (max-width: 600px) {
+  .analyze-form {
+    padding: 18px;
+  }
+
+  .analyze-container > h1 {
+    font-size: 26px;
+  }
+
+  .selected-file {
+    flex-wrap: wrap;
+  }
+}
+
+.selected-file {
+    color: #4ade80;
+    font-size: 14px;
+    margin-top: 10px;
+    overflow-wrap: anywhere;
+}
+
+.character-count {
+    color: #94a3b8;
+    font-size: 12px;
+    text-align: right;
+    margin-top: 6px;
+}
+
+.analyze-error {
+    background-color: #7f1d1d;
+    color: #fecaca;
+    border: 1px solid #b91c1c;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 15px 0;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.analyze-submit-btn {
+    width: 100%;
+    padding: 14px 20px;
+    background-color: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: background-color 0.2s;
+}
+
+.analyze-submit-btn:hover:not(:disabled) {
+    background-color: #4338ca;
+}
+
+.analyze-submit-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.analyze-spinner {
+    width: 18px;
+    height: 18px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: analyze-spin 0.8s linear infinite;
+}
+
+@keyframes analyze-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.analysis-loading {
+    margin-top: 20px;
+    padding: 18px;
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    color: #cbd5e1;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.analysis-loading h3 {
+    color: #a5b4fc;
+    margin-bottom: 10px;
+}
+
+.analysis-loading p {
+    font-size: 14px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .analyze-spinner {
+        animation: none;
+    }
+}
